@@ -4,9 +4,9 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "xkfuzzy"
-version = "1.0.0"
+version = "0.1.0"
 authors = [
-    {name = "xkfuzzy", email = "xkfuzzy@example.com"},
+    {name = "muhfajarags", email = "muhfajarags@gmail.com"},
 ]
 description = "A Python library for fuzzy membership calculations"
 readme = "README.md"
